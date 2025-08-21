@@ -1,18 +1,16 @@
-# Post-Quantum Cryptography Meets AI – A Student Exploration
+# Quantum-Resistant System Meets AI – A Student Exploration
 
-What happens when tomorrow’s cryptographic threats meet today’s intelligent algorithms?
+What happens when quantum computing threats challenge Cryptographic security, and today’s AI steps in to help?
 
-This project investigates how AI can enhance Post-Quantum Cryptography (PQC) — a new generation of cryptographic systems built to resist attacks from quantum computers. At its core, this is a simulation of secure communication between two parties (A and B), using NIST finalist lattice-based algorithms like **Kyber** and **NTRU**.
+This project, my senior summer research, dives into securing blockchain systems against quantum attacks using **Post-Quantum Cryptography (PQC)** and **Artificial Intelligence (AI)**. At its core, it simulates a hybrid security model combining the NIST-standardized **Kyber Key Encapsulation Mechanism (KEM)** with AI-driven anomaly detection to protect blockchain from both quantum and traditional threats.
 
-But we go further:  
-- We simulate real-world secure key exchanges using quantum-resistant methods  
-- We implement simplified versions of **Shor’s Algorithm** to understand the threat posed by quantum computing  
-- We integrate **machine learning** to optimize performance and detect anomalies in cryptographic workflows  
-- We treat cryptography not just as code, but as a system of logic, math, and strategic defense  
+Here’s what we explore:  
+- Simulate secure blockchain transactions using quantum-resistant **Kyber KEM**.  
+- Implement a simplified **Shor’s Algorithm** to understand quantum risks to classical cryptography (RSA and ECC).  
+- Integrate **machine learning** (Isolation Forests and Autoencoders) to detect suspicious blockchain activity.  
+- Approach cryptography as a blend of math, logic, and strategic defense.  
 
-This student-led project is both a practical toolkit and a conceptual journey—bridging quantum threats, lattice security, and artificial intelligence into a single hands-on experience.
-
-Built with Python. Guided by curiosity. Ready for the quantum future.
+This student-led project is both a practical toolkit and a conceptual journey—merging quantum-resistant cryptography, AI, and blockchain into a hands-on experiment.  
 
 
 ## How to Run
@@ -21,3 +19,27 @@ Install all dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+
+## What’s Inside
+
+- **Kyber Simulation**: Tests the lattice-based Kyber KEM for secure key exchanges in blockchain.  
+- **AI Anomaly Detection**: Uses Isolation Forests and Autoencoders to spot unusual transaction patterns.  
+- **Shor’s Algorithm Demo**: Shows how quantum computing threatens RSA and ECC.  
+- **Results**: Outputs in `results/`.  
+
+
+## Limitations
+
+- Relies on synthetic blockchain data, which may not fully mimic real-world scenarios.  
+- Combining Kyber and AI may increase computational demands.  
+- Integration with existing blockchain systems needs further testing.  
+
+## Future Steps
+
+- Test with real blockchain data.  
+- Optimize Kyber and AI for faster performance.  
+- Explore compatibility with popular blockchain platforms.  
+
+Built with passion, Python, and a vision for a secure quantum future.

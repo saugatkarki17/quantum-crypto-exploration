@@ -1,6 +1,6 @@
 # Explanation of Anomaly Detection Code
 
-This Python script simulates network traffic data, detects anomalies using the Isolation Forest algorithm, and visualizes the results. It’s designed to be simple for a student research project.
+This Python script simulates network traffic data, detects anomalies using the Isolation Forest algorithm, and visualizes the results. It’s designed to be simple for this research purpose project.
 
 ## Overview
 The code does three things:
@@ -46,7 +46,7 @@ The script:
 - A scatter plot is saved in the `results` folder, with normal points (blue) and anomalies (red).
 
 ## Why It Matters
-This code shows how to detect unusual network traffic, useful for spotting security issues like cyberattacks. Isolation Forest is great for small datasets and doesn’t need labeled data, making it perfect for student projects.
+This code shows how to detect unusual network traffic, useful for spotting security issues like cyberattacks. Isolation Forest is great for small datasets and doesn’t need labeled data, making it perfect for this project.
 
 ## How to Use
 1. Install Python and libraries (`pandas`, `matplotlib`, `scikit-learn`).
